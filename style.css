@@ -1,0 +1,132 @@
+/* ============================================================
+   ÖZEL CSS (Minimum 50 satır - yorumlar hariç)
+   Bootstrap ile birlikte özel tema kullanımı
+   ============================================================ */
+
+/* root ve var ile değişken oluşturup öyle renkleri atıyoruz */
+:root {
+  --ana-renk: #154246;
+  --ikincil-renk: #0ea5e9;
+  --vurgu-renk: #ff002b;
+  --metin-renk: #34f073;
+  --beyaz: #ffffff;
+  --kart-bg: #1b4d3e;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--ana-renk);
+  color: var(--metin-renk);
+  line-height: 1.7;
+}
+
+/* Navbar özelleştirme */
+.navbar-ozel {
+  background-color: rgba(22, 129, 216, 0.95) !important;
+  border-bottom: 2px solid var(--ikincil-renk);
+  padding: 1rem 0;
+}
+
+/* Nav link + hover (Hover 1) */
+.nav-link {
+  color: var(--beyaz) !important;
+  font-weight: 500;
+  margin: 0 8px;
+  transition: all 0.3s ease-in-out; 
+}
+.nav-link:hover {
+  color: var(--ikincil-renk) !important;
+  transform: translateY(-2px);
+}
+
+/* Özel buton + hover (Hover 2) */
+.btn-ozel {
+  background-color: var(--ikincil-renk);
+  color: var(--beyaz);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+.btn-ozel:hover {
+  background-color: var(--vurgu-renk);
+  box-shadow: 0 0 15px rgba(244, 63, 94, 0.5);
+  transform: scale(1.05);
+}
+
+/* Kart görünümü + hover (Hover 3) */
+.hizmet-karti {
+  background-color: var(--kart-bg);
+  border: 1px solid #334155;
+  border-radius: 15px;
+  transition: all 0.4s ease;
+}
+.hizmet-karti:hover {
+  transform: translateY(-10px);
+  border-color: var(--ikincil-renk);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Başlık rengi */
+.hizmet-karti h2,
+.hizmet-karti h4,
+.hizmet-karti h5 {
+  color: var(--beyaz);
+  margin-top: 0.25rem;
+}
+
+/* Bölüm boşlukları (spacing) */
+.bolum-bosluk {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+/* Footer */
+.footer-ozel {
+  background-color: rgba(22, 129, 216, 0.95) !important;
+  padding: 40px 0;
+  margin-top: 60px;
+  border-top: 1px solid #1e293b;
+}
+
+/* Form kontrol - Bootstrap override hissi */
+.form-control {
+  background-color: var(--kart-bg);
+  border: 1px solid #334155;
+  color: var(--beyaz);
+  padding: 15px;
+}
+.form-control:focus {
+  background-color: #1e293b;
+  border-color: var(--ikincil-renk);
+  color: var(--beyaz);
+  box-shadow: 0 0 0 0.25rem rgba(14, 165, 233, 0.25);
+}
+
+/* Liste görünümü */
+ul {
+  padding-left: 18px;
+}
+li {
+  margin-bottom: 4px;
+}
+
+/* Görseller */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Küçük ekran iyileştirmesi */
+@media (max-width: 576px) {
+  .display-4 {
+    font-size: 2.1rem;
+  }
+}
+/* Hizmet kartı içindeki açıklama yazıları */
+.hizmet-karti p {
+    color: #e5e7eb; 
+}
+
